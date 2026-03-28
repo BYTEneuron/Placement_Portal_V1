@@ -42,3 +42,6 @@ MISSING_FEATURES_GAP_REPORT.txt
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local history backups (can contain pre-cleanup objects)
+backups/
