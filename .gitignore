@@ -45,3 +45,5 @@ Thumbs.db
 
 # Local history backups (can contain pre-cleanup objects)
 backups/
+__pycache__/
+*.pyc
