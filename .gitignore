@@ -15,6 +15,17 @@ venv/
 # Database
 placement_portal.db
 
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+
 # Uploaded files
 static/uploads/
 
